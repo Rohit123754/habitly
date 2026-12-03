@@ -1,0 +1,167 @@
+/* Basic CSS for Habitly */
+
+/* CSS variables */
+:root {
+    --navy: #0B1F3A;
+    --teal: #14B8A6;
+    --background: #F8FAFC;
+    --white: #FFFFFF;
+}
+
+/* Common styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--navy);
+}
+
+/* Header */
+header {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 0;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin-top: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* Welcome section */
+.welcome {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.welcome h2 {
+    margin-top: 0;
+}
+
+/* Summary cards */
+.stats {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    width: 33.33%;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.stat-card h3 {
+    margin-top: 0;
+    color: #666666;
+}
+
+.number {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--teal);
+    margin-bottom: 0;
+}
+
+/* Habit cards */
+.habits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.habit-card {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.habit-card h3 {
+    margin-top: 0;
+}
+
+.habit-card p {
+    color: #666666;
+}
+
+button {
+    background-color: var(--teal);
+    color: var(--white);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0F9F91;
+}
+
+.habit-card:hover,
+.stat-card:hover {
+    box-shadow: 0 4px 12px #00000020;
+}
+
+/* Footer */
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Tablet screen */
+@media (max-width: 768px) {
+    .habits {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        width: 100%;
+    }
+
+    .habits {
+        grid-template-columns: 1fr;
+    }
+}
