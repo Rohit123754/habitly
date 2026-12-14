@@ -1,21 +1,23 @@
-# Habitly - CodGen Week 1
+# Habitly - CodGen Week 2
 
-This is a beginner-friendly habit tracker page made using only HTML and CSS.
+A simple habit tracker made with HTML, CSS and beginner-friendly JavaScript.
 
 ## Files
-- `index.html` contains the page structure.
-- `style.css` contains the design and responsive layout.
+- `index.html` - page structure
+- `style.css` - page design and responsive layout
+- `script.js` - add, complete, delete, save habits and load a daily quote
 
 ## How to run
-1. Open this folder in VS Code.
-2. Open `index.html` in your browser, or use the Live Server extension.
-3. Both files should remain in the same folder.
+1. Keep all three files in the same folder.
+2. Open this folder in VS Code.
+3. Open `index.html` with Live Server.
 
-## Important
-The Complete buttons are only for display. JavaScript is not used because Week 1 requires HTML and CSS only.
+## Features
+- Add a habit and choose an emoji
+- Complete or undo a habit for today
+- Delete a habit after confirmation
+- Live completed-habits summary
+- Save habits with localStorage
+- Daily quote with a fallback if the internet request fails
 
-## GitHub Pages
-1. Create a GitHub repository named `habitly`.
-2. Upload `index.html` and `style.css`.
-3. Go to Settings, then Pages.
-4. Select Deploy from a branch, choose `main` and `/ (root)`, then Save.
+Habit data is saved in this browser. The daily quote needs an internet connection.
