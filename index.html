@@ -7,28 +7,35 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Header -->
     <header>
         <h1>🌱 Habitly</h1>
         <p id="todayDate"></p>
     </header>
 
     <main>
+        <!-- Welcome section -->
         <section class="welcome">
             <h2>Build Good Habits Every Day!</h2>
             <p>Small steps today, big results tomorrow. REMEMBER</p>
             <p style="font-size: large;">"RISK IS ALWAYS BETTER THAN REGRET"</p>
         </section>
 
+        <!-- Daily quote -->
         <section class="quote-card">
             <h2>Quote of the Day</h2>
             <p id="quoteText">Loading...</p>
             <p id="quoteAuthor"></p>
         </section>
 
+        <!-- Add a new habit form -->
         <section>
             <h2>Add a New Habit</h2>
+
             <form id="habitForm">
                 <input type="text" id="habitInput" placeholder="Enter habit name">
+
                 <div class="emoji-row">
                     <span>Choose emoji:</span>
                     <button type="button" class="emoji selected" data-emoji="📚">📚</button>
@@ -38,37 +45,56 @@
                     <button type="button" class="emoji" data-emoji="💻">💻</button>
                     <button type="button" class="emoji" data-emoji="🎯">🎯</button>
                 </div>
+
                 <button type="submit">Add Habit</button>
                 <p id="message"></p>
             </form>
         </section>
 
+        <!-- Summary stats -->
         <section>
             <h2>My Progress</h2>
+
             <div class="stats">
-                <div class="stat-card"><h3>Done Today</h3><p class="number" id="doneToday">0/0</p></div>
-                <div class="stat-card"><h3>Best Streak</h3><p class="number" id="bestStreak">0 Days</p></div>
-                <div class="stat-card"><h3>This Week</h3><p class="number" id="thisWeek">0%</p></div>
+                <div class="stat-card">
+                    <h3>Done Today</h3>
+                    <p class="number" id="doneToday">0/0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Best Streak</h3>
+                    <p class="number" id="bestStreak">0 Days</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>This Week</h3>
+                    <p class="number" id="thisWeek">0%</p>
+                </div>
             </div>
         </section>
 
+        <!-- Weekly progress chart -->
         <section>
             <h2>Weekly Progress</h2>
             <div class="chart" id="weeklyChart"></div>
         </section>
 
+        <!-- Habit filters and list -->
         <section>
             <h2>My Daily Habits</h2>
+
             <div class="filters">
                 <button type="button" class="filter-btn active" data-filter="all">All</button>
                 <button type="button" class="filter-btn" data-filter="done">Done Today</button>
                 <button type="button" class="filter-btn" data-filter="pending">Pending</button>
             </div>
+
             <div class="habits" id="habitList"></div>
             <p id="emptyMessage"></p>
         </section>
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>Built with the CodGen Frontend Internship | codgen.in</p>
     </footer>
