@@ -15,8 +15,8 @@
     <main>
         <section class="welcome">
             <h2>Build Good Habits Every Day!</h2>
-            <p>Small steps today, big results tomorrow.  REMEMBER</p>
-            <p style="font-size: large;">"RISK IS ALWAYS BETTER THAN REGREAT"</p>
+            <p>Small steps today, big results tomorrow. REMEMBER</p>
+            <p style="font-size: large;">"RISK IS ALWAYS BETTER THAN REGRET"</p>
         </section>
 
         <section class="quote-card">
@@ -46,15 +46,24 @@
         <section>
             <h2>My Progress</h2>
             <div class="stats">
-                <div class="stat-card">
-                    <h3>Done Today</h3>
-                    <p class="number" id="doneToday">0/0</p>
-                </div>
+                <div class="stat-card"><h3>Done Today</h3><p class="number" id="doneToday">0/0</p></div>
+                <div class="stat-card"><h3>Best Streak</h3><p class="number" id="bestStreak">0 Days</p></div>
+                <div class="stat-card"><h3>This Week</h3><p class="number" id="thisWeek">0%</p></div>
             </div>
         </section>
 
         <section>
+            <h2>Weekly Progress</h2>
+            <div class="chart" id="weeklyChart"></div>
+        </section>
+
+        <section>
             <h2>My Daily Habits</h2>
+            <div class="filters">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="done">Done Today</button>
+                <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+            </div>
             <div class="habits" id="habitList"></div>
             <p id="emptyMessage"></p>
         </section>
@@ -63,6 +72,7 @@
     <footer>
         <p>Built with the CodGen Frontend Internship | codgen.in</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>

@@ -1,11 +1,11 @@
-# Habitly - CodGen Week 2
+# Habitly - CodGen Week 3
 
-A simple habit tracker made with HTML, CSS and beginner-friendly JavaScript.
+A simple habit tracker made with HTML, CSS, and vanilla JavaScript.
 
 ## Files
 - `index.html` - page structure
-- `style.css` - page design and responsive layout
-- `script.js` - add, complete, delete, save habits and load a daily quote
+- `style.css` - page design, weekly chart styling, and responsive layout
+- `script.js` - habit CRUD, streak calculation, weekly chart, filters, localStorage, and daily quote
 
 ## How to run
 1. Keep all three files in the same folder.
@@ -16,8 +16,11 @@ A simple habit tracker made with HTML, CSS and beginner-friendly JavaScript.
 - Add a habit and choose an emoji
 - Complete or undo a habit for today
 - Delete a habit after confirmation
-- Live completed-habits summary
-- Save habits with localStorage
+- Real streak counting for each habit (resets on a missed day)
+- Weekly progress bar chart (last 7 days) with today highlighted
+- Live summary stats: Done Today, Best Streak, and This Week completion rate
+- Filter habits by All, Done Today, and Pending (stays applied after updates)
+- Save habits automatically with `localStorage`
 - Daily quote with a fallback if the internet request fails
 
-Habit data is saved in this browser. The daily quote needs an internet connection.
+Habit data is saved locally in your browser. The daily quote requires an internet connection.
